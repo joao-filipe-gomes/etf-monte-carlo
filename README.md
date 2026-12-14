@@ -1,4 +1,4 @@
-# ETF Monte Carlo projection (GBM)
+<img src="assets/banner.png" alt="ETF Monte Carlo" width="100%">
 
 Python version of the simulation model from my master's thesis, *Clean energy ETFs - a new sustainable trend* (2022). It projects the long-term value of an investment plan in an ETF (an initial amount plus a yearly contribution) with a Geometric Brownian Motion-style model, repeated many times with Monte Carlo, and compares each fund with a benchmark.
 
