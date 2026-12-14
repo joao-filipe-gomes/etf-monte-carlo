@@ -32,9 +32,9 @@ def main() -> None:
     fig, axes = plt.subplots(2, 3, figsize=(13, 7), sharex=True)
     for ax, (name, sim) in zip(axes.flat, res.attrs["simulations"].items()):
         s = summarize(sim)
-        ax.fill_between(s.index, s["p5"], s["p50"], alpha=.25, label="5th to 50th percentile")
-        ax.plot(s.index, s["median"], label="median")
-        ax.plot(s.index, s["average"], "--", label="average")
+        ax.fill_between(s.index, s["p5"], s["p50"], alpha=.25, color="#005966", label="5th to 50th percentile")
+        ax.plot(s.index, s["median"], color="#005966", label="median")
+        ax.plot(s.index, s["average"], "--", color="#e69f00", label="average")
         ax.set_title(name); ax.set_yscale("log"); ax.grid(alpha=.3)
     axes.flat[0].legend(); fig.supxlabel("Year"); fig.supylabel("Portfolio value (log scale)")
     fig.tight_layout(); fig.savefig(out / "projection.png", dpi=130)
