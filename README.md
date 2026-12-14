@@ -2,6 +2,8 @@
 
 Python version of the simulation model from my master's thesis, *Clean energy ETFs - a new sustainable trend* (2022). It projects the long-term value of an investment plan in an ETF (an initial amount plus a yearly contribution) with a Geometric Brownian Motion-style model, repeated many times with Monte Carlo, and compares each fund with a benchmark.
 
+> **What this shows:** Turning a thesis model from Excel into reproducible Python: Monte Carlo simulation of an investment plan, with a fixed seed so every run can be checked.
+
 The thesis model lived in Excel. This repository reproduces its logic step by step, so the same method can be run on any set of monthly prices.
 
 ![Projection](docs/projection.png)
